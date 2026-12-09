@@ -1,6 +1,6 @@
-# AWIAA privacy policy
+# AWIAA legal pages
 
-Public privacy policy for the AWIAA Android app.
+Privacy policy and Terms of Service for the AWIAA Android app.
 
 - English: https://cwb-app-lab.github.io/awiaa-app/
 - Português: https://cwb-app-lab.github.io/awiaa-app/pt/
