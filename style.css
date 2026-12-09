@@ -138,6 +138,29 @@ a:hover {
   font-weight: 600;
 }
 
+.legal-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: -18px 0 32px;
+  font-size: 14px;
+}
+
+.legal-nav a,
+.legal-nav span {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.legal-nav a:hover {
+  color: var(--accent);
+}
+
+.legal-nav [aria-current="page"] {
+  color: var(--ink);
+  font-weight: 600;
+}
+
 .eyebrow {
   margin: 0 0 8px;
   font-size: 12px;
